@@ -188,3 +188,68 @@ body {
   color: #767676;
   margin-bottom: 16px;
 }
+/* +++++++++++++++++++++++++++++ */
+/* --- SERVIÇOS (ПК) --- */
+.services {
+  background-color: #F9F9F9;
+  padding-top: 120px;
+  padding-bottom: 120px;
+  border-bottom: 1px solid #E4E4E4;
+}
+
+.services-header {
+  width: 520px;
+  margin: 0 auto 64px auto;
+  text-align: center;
+}
+
+.services-header h2 {
+  font-size: 36px;
+  color: #0F241D;
+  margin-bottom: 16px;
+}
+
+.services-header p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #0F241D;
+}
+
+.text-green {
+  color: #69B99D;
+  font-weight: bold;
+}
+
+.services-cards {
+  display: flex;
+  justify-content: space-between;
+  gap: 32px;
+}
+
+.service-card {
+  flex: 1;
+  background-color: #F9F9F9;
+  padding: 58px 32px;
+  text-align: center;
+  border-bottom: 4px solid #69B99D;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.08);
+  border-radius: 4px 4px 0 0;
+}
+
+.service-card img {
+  width: 80px;
+  height: 80px;
+  margin-bottom: 24px;
+}
+
+.service-card h3 {
+  font-size: 24px;
+  color: #0F241D;
+  margin-bottom: 12px;
+}
+
+.service-card p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #767676;
+}
