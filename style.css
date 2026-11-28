@@ -42,6 +42,7 @@ body {
 
 .logo-dark {
   color: #0F241D;
+ 
 }
 
 .logo-green {
@@ -53,6 +54,7 @@ body {
   gap: 32px;
   height: 100%;
   align-items: center;
+  margin-right: 150px;
 }
 
 .menu-item {
@@ -114,6 +116,7 @@ body {
   position: relative;
   width: 630px;
   height: 440px;
+  margin-right: 60px;
 }
 
 .hero-shape {
@@ -132,6 +135,7 @@ body {
   height: 375px;
   border-radius: 4px;
 }
+
 /* +++++++++++++++ */
 /* --- SOBRE NÓS (ПК) --- */
 .about {
@@ -469,4 +473,54 @@ body {
 .contact-item span {
   font-size: 16px;
   color: #767676;
+}
+/* +++++++++++++++++++++++++++++ */
+/* --- FOOTER (ПК) --- */
+.footer {
+  background-color: #69B99D;
+  padding-top: 64px;
+  padding-bottom: 64px;
+width: 1200px;
+height: 237px;
+;
+ 
+}
+
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-left: 50px;
+ 
+}
+
+.footer-logo {
+  margin-bottom: 24px;
+}
+
+.logo-white {
+  color: #F9F9F9;
+}
+
+.footer-left p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #F9F9F9;
+  margin-bottom: 12px;
+}
+
+.footer-left p:last-child {
+  margin-bottom: 0;
+}
+
+.footer-socials {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  margin-right: 100px;
+}
+
+.footer-socials img {
+  width: 24px;
+  height: 24px;
 }
